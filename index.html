@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderWorld | Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home">Wander<span>World</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#contact">Contact Us</a>
+    </nav>
+    <form class="search" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Search beach, temple, country..." aria-label="Search destinations">
+      <button type="submit">Search</button>
+      <button type="button" class="clear" id="clearBtn">Clear</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="social" aria-label="Social media links">
+        <a href="https://www.facebook.com/" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/" aria-label="Instagram">◎</a>
+        <a href="https://www.youtube.com/" aria-label="YouTube">▶</a>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h1>Explore the world.<br><em>Find yourself.</em></h1>
+        <p>Discover remarkable destinations, experience new cultures and turn the places you dream about into memories.</p>
+        <a class="primary-btn" href="#recommendations">Explore destinations</a>
+      </div>
+      <div class="hero-note">Discover more. Travel deeper.</div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">GO BEYOND THE ORDINARY</p>
+      <h2>Every destination has a story.</h2>
+      <p>From sun-kissed beaches to peaceful temples and vibrant countries, explore local traditions, meet new people and experience the beauty of different cultures.</p>
+    </section>
+
+    <section class="recommendations" id="recommendations">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR CURIOUS TRAVELERS</p><h2>Find your inspiration</h2></div>
+        <p id="resultMessage" aria-live="polite">Explore our recommended places</p>
+      </div>
+      <div class="cards" id="resultsContainer"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div><p class="eyebrow">LET'S PLAN YOUR NEXT TRIP</p><h2>Ready to explore?</h2></div>
+      <a class="primary-btn" href="mailto:hello@wanderworld.example">Contact us</a>
+    </section>
+  </main>
+  <footer>© 2026 WanderWorld. Discover the world, one journey at a time.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

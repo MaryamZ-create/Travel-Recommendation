@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Nusa Penida",
+    "country": "Indonesia",
+    "category": "Beach",
+    "description": "Turquoise water, dramatic cliffs and quiet tropical coves.",
+    "image": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "beach",
+      "island",
+      "sea"
+    ]
+  },
+  {
+    "name": "Navagio Beach",
+    "country": "Greece",
+    "category": "Beach",
+    "description": "A striking coastline framed by bright blue Ionian water.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "beach",
+      "coast",
+      "sea"
+    ]
+  },
+  {
+    "name": "Angkor Wat",
+    "country": "Cambodia",
+    "category": "Temple",
+    "description": "Explore a remarkable temple complex and its rich history.",
+    "image": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "temple",
+      "history",
+      "culture"
+    ]
+  },
+  {
+    "name": "Kiyomizu-dera",
+    "country": "Japan",
+    "category": "Temple",
+    "description": "A historic hillside temple overlooking the city of Kyoto.",
+    "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "temple",
+      "shrine",
+      "culture"
+    ]
+  },
+  {
+    "name": "Japan",
+    "country": "Japan",
+    "category": "Country",
+    "description": "Discover ancient traditions, modern cities and beautiful landscapes.",
+    "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "country",
+      "asia",
+      "culture"
+    ]
+  },
+  {
+    "name": "Italy",
+    "country": "Italy",
+    "category": "Country",
+    "description": "Experience historic towns, art, architecture and unforgettable food.",
+    "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "country",
+      "europe",
+      "culture"
+    ]
+  },
+  {
+    "name": "Maldives",
+    "country": "Maldives",
+    "category": "Beach",
+    "description": "Relax beside clear lagoons and soft white-sand beaches.",
+    "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "beach",
+      "island",
+      "sea"
+    ]
+  },
+  {
+    "name": "Borobudur",
+    "country": "Indonesia",
+    "category": "Temple",
+    "description": "Visit a peaceful Buddhist monument surrounded by green hills.",
+    "image": "https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=900&q=80",
+    "keywords": [
+      "temple",
+      "history",
+      "culture"
+    ]
+  }
+]

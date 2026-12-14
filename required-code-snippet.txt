@@ -1,0 +1,25 @@
+// Fetch destination data from the JSON file
+async function loadDestinations() {
+  try {
+    const response = await fetch("./data.json");
+    if (!response.ok) throw new Error("Could not load destination data.");
+    allDestinations = await response.json();
+    displayResults(allDestinations);
+  } catch (error) {
+    resultMessage.textContent = "Recommendations could not be loaded. Please try again.";
+    console.error(error);
+  }
+}
+
+// Find recommendations matching the user's keyword
+function searchRecommendations(keyword) {
+  const term = keyword.trim().toLowerCase();
+  const matches = allDestinations.filter((place) => {
+    const searchableText = [
+      place.name, place.country, place.category,
+      place.description, ...(place.keywords || [])
+    ].join(" ").toLowerCase();
+    return searchableText.includes(term);
+  });
+  displayResults(matches);
+}
